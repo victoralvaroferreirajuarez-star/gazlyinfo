@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Gazly — Agencia Digital · Sitges</title>
+<meta name="description" content="Gazly es una agencia digital de Sitges. Webs, tiendas online y automatizaciones con diseño de alto impacto."/>
+<link rel="icon" type="image/png" href="data:image/png;base64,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"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400&display=swap" rel="stylesheet"/>
+<style>
+:root{
+  --bg:#F0EDE8;
+  --bg2:#E6E2DC;
+  --white:#FAFAF8;
+  --ink:#0A0A08;
+  --ink2:#1A1A16;
+  --ink3:rgba(10,10,8,0.5);
+  --ink4:rgba(10,10,8,0.25);
+  --acid:#C8F135;
+  --acid2:#B8E020;
+  --border:rgba(10,10,8,0.1);
+  --border2:rgba(10,10,8,0.18);
+  --r:10px;
+}
+[data-theme="dark"]{
+  --bg:#0E0E0C;
+  --bg2:#171714;
+  --white:#1A1A16;
+  --ink:#F0EDE8;
+  --ink2:#D8D4CE;
+  --ink3:rgba(240,237,232,0.5);
+  --ink4:rgba(240,237,232,0.25);
+  --border:rgba(240,237,232,0.08);
+  --border2:rgba(240,237,232,0.15);
+}
+/* Dark mode overrides para secciones oscuras que ya eran oscuras */
+[data-theme="dark"] .nosotros{background:var(--bg2)}
+[data-theme="dark"] .nos-left .sec-h{color:var(--ink)}
+[data-theme="dark"] .nos-left .sec-h em{color:var(--acid)}
+[data-theme="dark"] .nos-left .sec-num{color:var(--ink4)}
+[data-theme="dark"] .nos-p{color:var(--ink3)}
+[data-theme="dark"] .nos-val{background:rgba(240,237,232,.04);border-color:var(--border)}
+[data-theme="dark"] .nos-val-t{color:var(--ink)}
+[data-theme="dark"] .nos-val-d{color:var(--ink3)}
+[data-theme="dark"] .nos-stat{background:rgba(240,237,232,.04);border-color:var(--border)}
+[data-theme="dark"] .nos-stat-l{color:var(--ink3)}
+[data-theme="dark"] .marquee{background:var(--bg2)}
+[data-theme="dark"] .contacto{background:var(--bg2)}
+[data-theme="dark"] .con-h{color:var(--ink)}
+[data-theme="dark"] .con-h em{color:var(--acid)}
+[data-theme="dark"] .con-sub{color:var(--ink3)}
+[data-theme="dark"] .con-item{background:rgba(240,237,232,.03)}
+[data-theme="dark"] .con-ico{border-color:var(--border)}
+[data-theme="dark"] .con-label{color:var(--ink4)}
+[data-theme="dark"] .con-value{color:var(--ink)}
+[data-theme="dark"] .con-input{background:rgba(240,237,232,.05);border-color:var(--border2);color:var(--ink)}
+[data-theme="dark"] .con-input::placeholder{color:var(--ink4)}
+[data-theme="dark"] .con-select{background:rgba(240,237,232,.05);border-color:var(--border2);color:var(--ink3)}
+[data-theme="dark"] .plan-card.featured{background:#1a1a10;border-color:rgba(200,241,53,.2)}
+[data-theme="dark"] footer{background:var(--bg2)}
+[data-theme="dark"] .modal-box{background:var(--bg2);border-color:var(--border2)}
+
+/* THEME TOGGLE */
+.theme-toggle{width:44px;height:24px;background:var(--border2);border:none;border-radius:100px;position:relative;cursor:none;transition:background .3s;flex-shrink:0}
+.theme-toggle::after{content:'';position:absolute;width:18px;height:18px;background:var(--ink);border-radius:50%;top:3px;left:3px;transition:transform .3s,background .3s}
+[data-theme="dark"] .theme-toggle{background:rgba(200,241,53,.25)}
+[data-theme="dark"] .theme-toggle::after{transform:translateX(20px);background:var(--acid)}
+.theme-toggle-wrap{display:flex;align-items:center;gap:.6rem}
+.theme-icon{font-size:.9rem;line-height:1}
+*{margin:0;padding:0;box-sizing:border-box;cursor:none!important}
+html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(--ink);overflow-x:hidden}
+
+/* CURSOR — se adapta automáticamente a cualquier fondo */
+.cursor-dot{width:10px;height:10px;background:#fff;border-radius:50%;position:fixed;transform:translate(-50%,-50%);pointer-events:none;z-index:9999;mix-blend-mode:difference}
+.cursor-ring{width:34px;height:34px;border:1.5px solid #fff;border-radius:50%;position:fixed;transform:translate(-50%,-50%);transition:left .08s ease,top .08s ease,width .2s,height .2s;pointer-events:none;z-index:9998;mix-blend-mode:difference;opacity:.8}
+.cursor-ring.hovered{width:54px;height:54px;opacity:.5}
+
+/* GRAIN */
+body::after{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)' opacity='0.025'/%3E%3C/svg%3E");pointer-events:none;z-index:0}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:200;height:60px;display:flex;align-items:center;justify-content:space-between;padding:0 2.5rem;background:var(--bg);border-bottom:1px solid var(--border)}
+.logo{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.3rem;font-weight:800;letter-spacing:-.02em;color:var(--ink);cursor:pointer;display:flex;align-items:center;gap:.5rem}
+.logo-dot{width:8px;height:8px;background:var(--acid);border-radius:50%;display:inline-block}
+.nav-links{display:flex;gap:2.5rem}
+.nav-links a{font-size:.72rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);text-decoration:none;transition:color .2s;cursor:pointer;background:none;border:none}
+.nav-links a:hover{color:var(--ink)}
+.nav-cta{background:var(--ink);color:var(--bg);border:none;padding:.5rem 1.4rem;font-family:'Plus Jakarta Sans',sans-serif;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;transition:all .2s;border-radius:6px}
+.nav-cta:hover{background:var(--acid);color:var(--ink)}
+
+/* HERO */
+.hero{position:relative;z-index:1;min-height:100vh;padding-top:60px;display:flex;flex-direction:column;justify-content:space-between;padding-bottom:0}
+.hero-top{padding:3rem 2.5rem 1.5rem;display:flex;align-items:flex-start;justify-content:space-between}
+.hero-tag{font-size:.68rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--ink3);border:1px solid var(--border2);padding:.4rem .9rem;border-radius:100px}
+.hero-location{font-size:.68rem;font-weight:400;letter-spacing:.16em;text-transform:uppercase;color:var(--ink3)}
+.hero-h1{padding:0 2.5rem;font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(3rem,7.5vw,7rem);font-weight:800;line-height:.95;letter-spacing:-.04em;color:var(--ink);position:relative}
+.hero-h1 .line2{color:var(--ink3)}
+.hero-h1 .accent{color:var(--acid);display:inline-block;background:var(--ink);padding:0 .2em;line-height:1.1;border-radius:6px}
+.hero-bottom{padding:2.5rem;display:grid;grid-template-columns:1fr 1fr 1fr;gap:2rem;border-top:1px solid var(--border);margin-top:2rem}
+.hb-item{display:flex;flex-direction:column;gap:.4rem}
+.hb-label{font-size:.62rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--ink4)}
+.hb-value{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.1rem;font-weight:700;color:var(--ink)}
+.hb-p{font-size:.82rem;font-weight:400;color:var(--ink3);line-height:1.6;max-width:260px}
+.hero-cta-row{padding:0 2.5rem 2.5rem;display:flex;align-items:center;gap:1.2rem}
+.btn-big{background:var(--ink);color:var(--bg);padding:1rem 2.2rem;font-family:'Plus Jakarta Sans',sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border:none;cursor:pointer;transition:all .25s;display:flex;align-items:center;gap:.6rem;border-radius:8px}
+.btn-big:hover{background:var(--acid);color:var(--ink)}
+.btn-big svg{transition:transform .2s}
+.btn-big:hover svg{transform:translateX(4px)}
+.btn-outline{background:transparent;color:var(--ink);padding:1rem 2rem;font-family:'Plus Jakarta Sans',sans-serif;font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;border:1.5px solid var(--border2);cursor:pointer;transition:all .22s;border-radius:8px}
+.btn-outline:hover{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+.hero-scroll-hint{font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink4);display:flex;align-items:center;gap:.5rem;margin-left:auto}
+.scroll-arrow{animation:bounce .8s ease-in-out infinite alternate}
+@keyframes bounce{from{transform:translateY(0)}to{transform:translateY(4px)}}
+
+/* MARQUEE */
+.marquee{position:relative;z-index:1;background:var(--ink);padding:.7rem 0;overflow:hidden;border-top:1px solid var(--border)}
+.marquee-track{display:inline-flex;gap:3rem;animation:scroll 18s linear infinite;white-space:nowrap}
+.marquee-item{font-family:'Plus Jakarta Sans',sans-serif;font-size:.7rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--bg);opacity:.5}
+.marquee-sep{color:var(--acid);opacity:1}
+@keyframes scroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+/* SERVICIOS */
+.servicios{position:relative;z-index:1;padding:6rem 2.5rem;max-width:1400px;margin:0 auto}
+.sec-row{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:3rem}
+.sec-num{font-family:'Plus Jakarta Sans',sans-serif;font-size:.72rem;font-weight:700;color:var(--ink4);letter-spacing:.1em}
+.sec-h{font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(2rem,4vw,3.2rem);font-weight:800;letter-spacing:-.03em;color:var(--ink)}
+.sec-h em{font-style:italic;font-weight:300;color:var(--ink3)}
+.srv-list{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--border)}
+.srv-row{display:grid;grid-template-columns:3rem 1fr auto auto;gap:2rem;align-items:center;padding:1.8rem 0;border-bottom:1px solid var(--border);cursor:default;transition:background .2s;position:relative;border-radius:0}
+.srv-row:hover{background:var(--bg2)}
+.srv-row:hover .srv-arrow{opacity:1;transform:translateX(0)}
+.srv-n{font-family:'Plus Jakarta Sans',sans-serif;font-size:.72rem;font-weight:700;color:var(--ink4)}
+.srv-info{display:flex;flex-direction:column;gap:.3rem}
+.srv-name{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.3rem;font-weight:700;letter-spacing:-.02em;color:var(--ink)}
+.srv-desc{font-size:.8rem;font-weight:400;color:var(--ink3);max-width:450px;line-height:1.6}
+.srv-price-wrap{display:flex;flex-direction:column;align-items:flex-end;gap:.2rem}
+.srv-price{font-family:'Plus Jakarta Sans',sans-serif;font-size:.8rem;font-weight:700;color:var(--ink3);white-space:nowrap;letter-spacing:.04em;text-align:right}
+.srv-time{font-size:.68rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--ink4);white-space:nowrap;text-align:right}
+.srv-arrow{opacity:0;transform:translateX(-8px);transition:all .2s;font-size:1.2rem;color:var(--acid)}
+
+/* NOSOTROS */
+.nosotros{position:relative;z-index:1;background:var(--ink);padding:6rem 2.5rem}
+.nos-inner{max-width:1400px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:6rem;align-items:start}
+.nos-left .sec-num{color:rgba(240,237,232,.2)}
+.nos-left .sec-h{color:var(--bg)}
+.nos-left .sec-h em{color:var(--acid)}
+.nos-p{font-size:.92rem;font-weight:400;color:rgba(240,237,232,.55);line-height:1.95;margin-top:1.5rem}
+.nos-values{display:grid;grid-template-columns:1fr 1fr;gap:1rem;background:transparent;margin-top:2.5rem}
+.nos-val{background:rgba(240,237,232,.05);padding:1.8rem;transition:background .2s;border-radius:12px;border:1px solid rgba(240,237,232,.06)}
+.nos-val:hover{background:rgba(240,237,232,.08)}
+.nos-val-n{font-family:'Plus Jakarta Sans',sans-serif;font-size:2rem;font-weight:800;color:var(--acid);line-height:1}
+.nos-val-t{font-family:'Plus Jakarta Sans',sans-serif;font-size:.88rem;font-weight:700;color:var(--bg);margin:.4rem 0 .3rem}
+.nos-val-d{font-size:.78rem;font-weight:400;color:rgba(240,237,232,.4);line-height:1.6}
+.nos-right{display:flex;flex-direction:column;gap:.8rem;margin-top:3.8rem}
+.nos-stat{background:rgba(240,237,232,.05);padding:2rem;display:flex;align-items:center;gap:1.5rem;transition:background .2s;border-radius:12px;border:1px solid rgba(240,237,232,.06)}
+.nos-stat:hover{background:rgba(240,237,232,.08)}
+.nos-stat-n{font-family:'Plus Jakarta Sans',sans-serif;font-size:2.5rem;font-weight:800;color:var(--acid);line-height:1;flex-shrink:0}
+.nos-stat-l{font-size:.78rem;font-weight:400;color:rgba(240,237,232,.45);line-height:1.5}
+
+/* PROCESO */
+.proceso{position:relative;z-index:1;padding:6rem 2.5rem;max-width:1400px;margin:0 auto}
+.proceso-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin-top:3rem}
+.proc-card{background:var(--bg);padding:2.5rem 2rem;transition:background .3s;position:relative;overflow:hidden;border-radius:12px;border:1px solid var(--border)}
+.proc-card:hover{background:var(--bg2)}
+.proc-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--acid);transform:scaleX(0);transition:transform .3s;transform-origin:left;border-radius:0}
+.proc-card:hover::before{transform:scaleX(1)}
+.proc-n{font-family:'Plus Jakarta Sans',sans-serif;font-size:3rem;font-weight:800;color:var(--border2);line-height:1;margin-bottom:1.2rem}
+.proc-t{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.05rem;font-weight:700;color:var(--ink);margin-bottom:.5rem}
+.proc-d{font-size:.8rem;font-weight:400;color:var(--ink3);line-height:1.7}
+
+/* PRECIOS */
+.precios{position:relative;z-index:1;background:var(--bg2);border-top:1px solid var(--border);padding:6rem 2.5rem}
+.precios-inner{max-width:1400px;margin:0 auto}
+.precios-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:3rem}
+.plan-card{background:var(--bg);padding:2.5rem;position:relative;transition:transform .3s;border-radius:14px;border:1px solid var(--border)}
+.plan-card.featured{background:var(--ink);transform:translateY(-8px);border-color:transparent}
+.plan-tag{font-size:.6rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--ink4);margin-bottom:.5rem}
+.plan-card.featured .plan-tag{color:rgba(240,237,232,.45)}
+.plan-name{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.6rem;font-weight:800;color:var(--ink);margin-bottom:.5rem}
+.plan-card.featured .plan-name{color:#FFFFFF}
+.plan-desc{font-size:.8rem;font-weight:400;color:var(--ink3);line-height:1.65;margin-bottom:1.8rem;min-height:3.5rem}
+.plan-card.featured .plan-desc{color:rgba(255,255,255,.55)}
+.plan-price{display:flex;align-items:baseline;gap:.4rem;margin-bottom:.3rem}
+.plan-price-n{font-family:'Plus Jakarta Sans',sans-serif;font-size:2.8rem;font-weight:800;color:var(--ink);line-height:1}
+.plan-card.featured .plan-price-n{color:var(--acid)}
+.plan-price-s{font-size:.75rem;font-weight:400;color:var(--ink4)}
+.plan-card.featured .plan-price-s{color:rgba(255,255,255,.4)}
+.plan-delivery{font-size:.68rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--ink4);margin-bottom:2rem}
+.plan-card.featured .plan-delivery{color:rgba(255,255,255,.4)}
+.plan-features{display:flex;flex-direction:column;gap:.7rem;margin-bottom:2rem}
+.pf{display:flex;align-items:center;gap:.7rem;font-size:.8rem;font-weight:400;color:var(--ink3)}
+.plan-card.featured .pf{color:rgba(255,255,255,.65)}
+.pf-dot{width:6px;height:6px;background:var(--acid);border-radius:50%;flex-shrink:0}
+.plan-btn{width:100%;background:rgba(10,10,8,.08);color:var(--ink);border:none;padding:.85rem;font-family:'Plus Jakarta Sans',sans-serif;font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;transition:all .22s;border-radius:8px}
+.plan-btn:hover{background:var(--ink);color:var(--bg)}
+.plan-card.featured .plan-btn{background:var(--acid);color:#0A0A08}
+.plan-card.featured .plan-btn:hover{background:#d4f045}
+
+/* PORTFOLIO */
+.portfolio{position:relative;z-index:1;padding:6rem 2.5rem;max-width:1400px;margin:0 auto}
+.port-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:3rem}
+.port-card{background:var(--bg);padding:2.5rem;transition:background .3s;position:relative;border-radius:14px;border:1px solid var(--border);overflow:visible}
+.port-card:hover{background:var(--bg2)}
+.port-card-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:1.5rem;position:relative;z-index:2}
+.port-cat{font-size:.65rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--border2);padding:.28rem .8rem;color:var(--ink3);border-radius:100px}
+.port-live{font-size:.65rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--acid);background:var(--ink);padding:.28rem .8rem;display:flex;align-items:center;gap:.4rem;border-radius:100px;position:relative;z-index:2}
+.port-live-dot{width:5px;height:5px;background:var(--acid);border-radius:50%;animation:pulse2 1.5s ease-in-out infinite}
+@keyframes pulse2{0%,100%{opacity:1}50%{opacity:.3}}
+.port-visual{height:160px;background:var(--bg2);display:flex;align-items:center;justify-content:center;margin-bottom:1.5rem;border:1px solid var(--border);position:relative;overflow:hidden;border-radius:10px;z-index:1}
+.port-visual-text{font-family:'Plus Jakarta Sans',sans-serif;font-size:7rem;font-weight:800;color:var(--border);line-height:1}
+.port-name{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.2rem;font-weight:800;color:var(--ink);margin-bottom:.4rem;letter-spacing:-.02em}
+.port-desc{font-size:.8rem;font-weight:400;color:var(--ink3);line-height:1.65}
+.port-card.clickable{cursor:none}
+.port-card.clickable:hover .port-name::after{content:' →';color:var(--acid)}
+.port-soon{opacity:.5}
+.port-soon-t{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.2rem;font-weight:800;color:var(--ink);margin-bottom:.4rem}
+.port-soon-s{font-size:.8rem;font-weight:400;color:var(--ink3)}
+
+/* CONTACTO */
+.contacto{position:relative;z-index:1;background:var(--ink);padding:6rem 2.5rem}
+.contacto-inner{max-width:1400px;margin:0 auto}
+.con-h{font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(2.2rem,4.5vw,4.5rem);font-weight:800;letter-spacing:-.04em;color:var(--bg);line-height:1.05;margin-bottom:1rem}
+.con-h em{font-style:italic;font-weight:300;color:var(--acid)}
+.con-sub{font-size:.92rem;font-weight:400;color:rgba(240,237,232,.45);line-height:1.8;max-width:520px;margin-bottom:4rem}
+.con-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+.con-info{display:flex;flex-direction:column;gap:.6rem}
+.con-item{display:flex;align-items:center;gap:1rem;padding:1.2rem 1.4rem;border:1px solid rgba(240,237,232,.08);background:rgba(240,237,232,.03);border-radius:10px}
+.con-ico{width:36px;height:36px;border:1px solid rgba(240,237,232,.12);display:flex;align-items:center;justify-content:center;flex-shrink:0;border-radius:8px}
+.con-label{font-size:.65rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:rgba(240,237,232,.3)}
+.con-value{font-size:.9rem;font-weight:400;color:rgba(240,237,232,.7);margin-top:.1rem}
+
+.con-form{display:flex;flex-direction:column;gap:.8rem}
+.con-input{background:rgba(240,237,232,.06);border:1px solid rgba(240,237,232,.12);color:var(--bg);font-family:'Plus Jakarta Sans',sans-serif;font-size:.85rem;font-weight:400;padding:.9rem 1.1rem;outline:none;transition:border-color .2s;width:100%;border-radius:8px}
+.con-input:focus{border-color:var(--acid)}
+.con-input::placeholder{color:rgba(240,237,232,.25)}
+
+/* SELECT PERSONALIZADO */
+.select-wrap{position:relative}
+.select-wrap::after{content:'▾';position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);color:rgba(240,237,232,.4);font-size:.8rem;pointer-events:none}
+.con-select{appearance:none;-webkit-appearance:none;background:rgba(240,237,232,.06);border:1px solid rgba(240,237,232,.12);color:rgba(240,237,232,.55);font-family:'Plus Jakarta Sans',sans-serif;font-size:.85rem;font-weight:400;padding:.9rem 2.5rem .9rem 1.1rem;outline:none;width:100%;cursor:pointer;border-radius:8px;transition:border-color .2s}
+.con-select:focus{border-color:var(--acid)}
+.con-select option{background:#1a1a16;color:#f0ede8}
+
+.con-textarea{resize:none;min-height:100px}
+.con-submit{background:var(--acid);color:var(--ink);border:none;padding:1rem 2rem;font-family:'Plus Jakarta Sans',sans-serif;font-size:.8rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;transition:all .22s;width:100%;display:flex;align-items:center;justify-content:center;gap:.6rem;margin-top:.4rem;border-radius:8px}
+.con-submit:hover{background:#d4f045;transform:translateY(-1px)}
+
+footer{position:relative;z-index:1;background:var(--ink);border-top:1px solid rgba(240,237,232,.08);padding:1.5rem 2.5rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.footer-logo{font-family:'Plus Jakarta Sans',sans-serif;font-size:.9rem;font-weight:800;color:rgba(240,237,232,.3);display:flex;align-items:center;gap:.4rem}
+.footer-mid{font-size:.62rem;font-weight:400;letter-spacing:.14em;text-transform:uppercase;color:rgba(240,237,232,.18)}
+.footer-by{font-size:.72rem;font-weight:400;color:rgba(240,237,232,.25)}
+
+/* LANG SELECTOR */
+.lang-sel-wrap{position:relative}
+.lang-cur-btn{display:flex;align-items:center;gap:.55rem;font-family:'Plus Jakarta Sans',sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.06em;color:rgba(240,237,232,.75);border:1.5px solid rgba(240,237,232,.2);padding:.5rem 1rem;cursor:none;background:rgba(240,237,232,.06);border-radius:8px;transition:all .2s}
+.lang-cur-btn:hover{border-color:rgba(200,241,53,.6);color:var(--acid)}
+.lang-cur-btn .arr{font-size:.6rem;transition:transform .2s}
+.lang-sel-wrap.open .arr{transform:rotate(180deg)}
+.lang-drop-menu{position:absolute;bottom:calc(100% + .6rem);right:0;background:#1a1a16;border:1.5px solid rgba(240,237,232,.12);min-width:155px;display:none;z-index:400;border-radius:10px;overflow:hidden;box-shadow:0 12px 32px rgba(0,0,0,.5)}
+.lang-sel-wrap.open .lang-drop-menu{display:block}
+.lang-drop-opt{display:flex;align-items:center;gap:.65rem;padding:.65rem 1rem;font-family:'Plus Jakarta Sans',sans-serif;font-size:.8rem;font-weight:500;color:rgba(240,237,232,.55);cursor:none;transition:background .15s}
+.lang-drop-opt:hover{background:rgba(240,237,232,.07);color:rgba(240,237,232,.9)}
+.lang-drop-opt.active{color:var(--acid)}
+
+/* MODAL PLANES */
+.modal-overlay{position:fixed;inset:0;background:rgba(10,10,8,.75);z-index:500;display:none;align-items:center;justify-content:center;padding:2rem;backdrop-filter:blur(6px)}
+.modal-overlay.open{display:flex}
+.modal-box{background:var(--bg);border-radius:18px;padding:3rem;max-width:520px;width:100%;position:relative;border:1px solid var(--border2);box-shadow:0 32px 80px rgba(10,10,8,.3)}
+.modal-close{position:absolute;top:1.2rem;right:1.2rem;width:32px;height:32px;background:var(--bg2);border:none;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:none;font-size:1rem;color:var(--ink3);transition:all .2s}
+.modal-close:hover{background:var(--ink);color:var(--bg)}
+.modal-plan-tag{font-size:.62rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--ink4);margin-bottom:.4rem}
+.modal-plan-name{font-family:'Plus Jakarta Sans',sans-serif;font-size:2rem;font-weight:800;color:var(--ink);margin-bottom:.4rem}
+.modal-plan-price{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.1rem;font-weight:700;color:var(--acid);background:var(--ink);display:inline-block;padding:.2rem .8rem;border-radius:6px;margin-bottom:1.2rem}
+.modal-plan-desc{font-size:.88rem;font-weight:400;color:var(--ink3);line-height:1.75;margin-bottom:1.8rem;border-bottom:1px solid var(--border);padding-bottom:1.5rem}
+.modal-features{display:flex;flex-direction:column;gap:.7rem;margin-bottom:2rem}
+.modal-pf{display:flex;align-items:flex-start;gap:.7rem;font-size:.82rem;font-weight:400;color:var(--ink)}
+.modal-pf-dot{width:7px;height:7px;background:var(--acid);border-radius:50%;flex-shrink:0;margin-top:.4rem}
+.modal-cta{width:100%;background:var(--ink);color:var(--bg);border:none;padding:1rem;font-family:'Plus Jakarta Sans',sans-serif;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;cursor:none;transition:all .22s;border-radius:8px;display:flex;align-items:center;justify-content:center;gap:.5rem}
+.modal-cta:hover{background:var(--acid);color:var(--ink)}
+@media(max-width:900px){
+  .modal-box{padding:2rem}
+}
+
+/* SCROLL SNAP — solo desktop */
+@media(min-width:901px){
+  html{scroll-snap-type:y mandatory;scroll-behavior:smooth}
+  .stack-section{scroll-snap-align:start;scroll-snap-stop:always;min-height:100vh}
+  .marquee.stack-section{min-height:auto;scroll-snap-align:none}
+}
+@media(max-width:900px){
+  html{scroll-snap-type:none}
+  .stack-section{min-height:auto;scroll-snap-align:none;scroll-snap-stop:unset}
+}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+.hero-h1{animation:fadeUp .7s ease both}
+.hero-top{animation:fadeUp .5s ease both}
+.hero-cta-row{animation:fadeUp .9s ease both}
+
+@media(max-width:900px){
+  /* NAV */
+  nav{padding:0 1.2rem}.nav-links{display:none}
+  body{cursor:auto}.cursor-dot,.cursor-ring{display:none}
+
+  /* HERO */
+  .hero-h1{font-size:clamp(2.2rem,9vw,3.5rem);padding:0 1.2rem}
+  .hero-top,.hero-cta-row{padding:1.2rem 1.2rem}
+  .hero-bottom{padding:1.2rem;grid-template-columns:1fr;gap:1rem}
+  .hero-scroll-hint{display:none}
+  .btn-big,.btn-outline{padding:.8rem 1.4rem;font-size:.72rem;width:100%;justify-content:center}
+  .hero-cta-row{flex-direction:column;gap:.7rem}
+
+  /* SERVICIOS — en móvil layout vertical sin precio desalineado */
+  .servicios,.proceso,.portfolio,.precios,.contacto,.nosotros{padding:3rem 1.2rem}
+  .srv-row{
+    grid-template-columns:2rem 1fr;
+    grid-template-rows:auto auto;
+    gap:.8rem 1rem;
+    padding:1.4rem 0;
+  }
+  .srv-row .srv-price-wrap{
+    grid-column:2;
+    display:flex;align-items:center;gap:.8rem;
+  }
+  .srv-arrow{display:none}
+  .srv-price{font-size:.75rem}
+  .srv-time{font-size:.62rem}
+  .srv-name{font-size:1.1rem}
+
+  /* NOSOTROS */
+  .nos-inner{grid-template-columns:1fr;gap:2rem}
+  .nos-values{grid-template-columns:1fr 1fr}
+  .nos-right{flex-direction:row;flex-wrap:wrap;gap:.6rem;margin-top:0}
+  .nos-stat{flex:1;min-width:140px;padding:1.2rem}
+  .nos-stat-n{font-size:1.8rem}
+
+  /* PROCESO */
+  .proceso-grid{grid-template-columns:1fr;gap:.7rem}
+  .proc-card{padding:1.5rem}
+
+  /* PRECIOS */
+  .precios-grid{grid-template-columns:1fr;gap:1rem}
+  .plan-card.featured{transform:none}
+  .plan-card{padding:1.8rem}
+
+  /* PORTFOLIO */
+  .port-grid{grid-template-columns:1fr;gap:.8rem}
+
+  /* CONTACTO */
+  .con-grid{grid-template-columns:1fr;gap:2rem}
+  .con-form{padding:1.5rem}
+
+  /* FOOTER */
+  footer{padding:1.2rem;flex-direction:column;text-align:center;gap:.6rem}
+
+  /* SELECTOR IDIOMA — abajo */
+  #lang-sel-wrap{bottom:1rem;right:1rem}
+}
+</style>
+</head>
+<body>
+
+<!-- CURSOR -->
+<div class="cursor-dot" id="cd"></div>
+<div class="cursor-ring" id="cr"></div>
+
+<nav>
+  <div class="logo" onclick="goTo('hero')">Gazly<span class="logo-dot"></span></div>
+  <div class="nav-links">
+    <a onclick="goTo('servicios')" id="nl-srv">Servicios</a>
+    <a onclick="goTo('nosotros')" id="nl-nos">Nosotros</a>
+    <a onclick="goTo('precios')" id="nl-pre">Precios</a>
+    <a onclick="goTo('portfolio')" id="nl-por">Portfolio</a>
+    <a onclick="goTo('contacto')" id="nl-con">Contacto</a>
+  </div>
+  <div style="display:flex;align-items:center;gap:1rem">
+    <div class="theme-toggle-wrap">
+      <span class="theme-icon" id="theme-icon">☀️</span>
+      <button class="theme-toggle" id="theme-toggle" onclick="toggleTheme()" title="Modo oscuro/claro"></button>
+    </div>
+    <button class="nav-cta" onclick="goTo('contacto')" id="txt-navcta">Hablemos</button>
+  </div>
+</nav>
+
+<!-- STACK SCROLL WRAPPER -->
+<div class="stack-wrap">
+
+<!-- HERO -->
+<div class="hero stack-section" id="hero">
+  <div class="hero-top">
+    <div class="hero-tag" id="txt-tag">Agencia Digital · Sitges, Barcelona</div>
+    <div class="hero-location" id="txt-loc">41°14'N · 1°48'E</div>
+  </div>
+  <h1 class="hero-h1" id="txt-h1">Transformamos<br><span class="line2">ideas en</span><br><span class="accent" id="txt-accent">realidades</span></h1>
+  <div class="hero-cta-row">
+    <button class="btn-big" onclick="goTo('contacto')" id="txt-cta1">
+      Iniciar proyecto
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </button>
+    <button class="btn-outline" onclick="goTo('servicios')" id="txt-cta2">Ver servicios</button>
+    <div class="hero-scroll-hint" id="txt-scroll">Scroll <span class="scroll-arrow">↓</span></div>
+  </div>
+  <div class="hero-bottom">
+    <div class="hb-item">
+      <div class="hb-label" id="txt-hbl1">Fundada en</div>
+      <div class="hb-value">2025</div>
+    </div>
+    <div class="hb-item">
+      <div class="hb-label" id="txt-hbl2">Especialidades</div>
+      <div class="hb-value" id="txt-hbv2">Webs · Tiendas · Automatizaciones</div>
+    </div>
+    <div class="hb-item">
+      <div class="hb-label" id="txt-hbl3">Sobre nosotros</div>
+      <div class="hb-p" id="txt-hbp">Diseñamos y desarrollamos presencias digitales de alto impacto para empresas que exigen excelencia.</div>
+    </div>
+  </div>
+</div>
+
+<!-- MARQUEE -->
+<div class="marquee stack-section" style="top:60px">
+  <div class="marquee-track">
+    <span class="marquee-item">Diseño Web</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">Tiendas Online</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">Automatizaciones</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">Sitges · Barcelona</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">Entrega en días</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">Diseño Web</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">Tiendas Online</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">Automatizaciones</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">Sitges · Barcelona</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">Entrega en días</span><span class="marquee-sep">✦</span>
+  </div>
+</div>
+
+<!-- SERVICIOS -->
+<div class="servicios stack-section" id="servicios">
+  <div class="sec-row">
+    <div>
+      <div class="sec-num">01 —</div>
+      <div class="sec-h" id="txt-sh1">Lo que <em>hacemos</em></div>
+    </div>
+  </div>
+  <div class="srv-list">
+    <div class="srv-row">
+      <div class="srv-n">01</div>
+      <div class="srv-info">
+        <div class="srv-name" id="txt-s1">Páginas Web</div>
+        <div class="srv-desc" id="txt-s1d">Diseñamos páginas atractivas, rápidas y profesionales que representan tu negocio y convierten visitas en clientes.</div>
+      </div>
+      <div class="srv-price-wrap">
+        <div class="srv-price" id="txt-s1p">desde 200€</div>
+        <div class="srv-time" id="txt-s1t">5–7 días</div>
+      </div>
+      <div class="srv-arrow">→</div>
+    </div>
+    <div class="srv-row">
+      <div class="srv-n">02</div>
+      <div class="srv-info">
+        <div class="srv-name" id="txt-s2">Tiendas Online</div>
+        <div class="srv-desc" id="txt-s2d">Lanza tu tienda con pasarela de pago integrada y diseño que inspira confianza. Lista para vender desde el primer día.</div>
+      </div>
+      <div class="srv-price-wrap">
+        <div class="srv-price" id="txt-s2p">desde 400€</div>
+        <div class="srv-time" id="txt-s2t">10–14 días</div>
+      </div>
+      <div class="srv-arrow">→</div>
+    </div>
+    <div class="srv-row">
+      <div class="srv-n">03</div>
+      <div class="srv-info">
+        <div class="srv-name" id="txt-s3">Automatizaciones</div>
+        <div class="srv-desc" id="txt-s3d">Eliminamos tareas repetitivas con scripts y flujos automatizados. Más eficiencia, menos costes operativos.</div>
+      </div>
+      <div class="srv-price-wrap">
+        <div class="srv-price" id="txt-s3p">desde 100€</div>
+        <div class="srv-time" id="txt-s3t">Según proyecto</div>
+      </div>
+      <div class="srv-arrow">→</div>
+    </div>
+  </div>
+</div>
+
+<!-- NOSOTROS -->
+<div class="nosotros stack-section" id="nosotros">
+  <div class="nos-inner">
+    <div class="nos-left">
+      <div class="sec-num">02 —</div>
+      <div class="sec-h" id="txt-sh2">Sobre <em>Gazly</em></div>
+      <p class="nos-p" id="txt-np1">En Gazly combinamos diseño de alto nivel con tecnología moderna para crear experiencias digitales que no solo impresionan, sino que convierten visitantes en clientes.</p>
+      <p class="nos-p" id="txt-np2">Con base en Sitges, Barcelona, operamos con clientes locales e internacionales. Cada proyecto recibe la misma atención al detalle y compromiso de excelencia.</p>
+      <div class="nos-values">
+        <div class="nos-val"><div class="nos-val-n">01</div><div class="nos-val-t" id="txt-v1t">Excelencia</div><div class="nos-val-d" id="txt-v1d">Cada píxel, cada línea de código, pensada para impactar.</div></div>
+        <div class="nos-val"><div class="nos-val-n">02</div><div class="nos-val-t" id="txt-v2t">Claridad</div><div class="nos-val-d" id="txt-v2d">Comunicación directa, presupuestos transparentes, sin sorpresas.</div></div>
+        <div class="nos-val"><div class="nos-val-n">03</div><div class="nos-val-t" id="txt-v3t">Velocidad</div><div class="nos-val-d" id="txt-v3d">Entregas rápidas sin sacrificar calidad.</div></div>
+        <div class="nos-val"><div class="nos-val-n">04</div><div class="nos-val-t" id="txt-v4t">Compromiso</div><div class="nos-val-d" id="txt-v4d">Tu éxito es nuestro éxito. Somos tu partner digital.</div></div>
+      </div>
+    </div>
+    <div class="nos-right">
+      <div class="nos-stat"><div class="nos-stat-n">+10</div><div class="nos-stat-l" id="txt-st1">Proyectos completados<br>en 2025–2026</div></div>
+      <div class="nos-stat"><div class="nos-stat-n">24h</div><div class="nos-stat-l" id="txt-st2">Tiempo máximo<br>de respuesta</div></div>
+      <div class="nos-stat"><div class="nos-stat-n">5★</div><div class="nos-stat-l" id="txt-st3">Satisfacción<br>garantizada</div></div>
+      <div class="nos-stat"><div class="nos-stat-n">ES·EN</div><div class="nos-stat-l" id="txt-st4">Bilingüe nativo<br>Español & English</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- PROCESO -->
+<div class="proceso stack-section" id="proceso">
+  <div class="sec-row">
+    <div>
+      <div class="sec-num">03 —</div>
+      <div class="sec-h" id="txt-sh3">Cómo <em>trabajamos</em></div>
+    </div>
+  </div>
+  <div class="proceso-grid">
+    <div class="proc-card"><div class="proc-n">01</div><div class="proc-t" id="txt-p1t">Briefing</div><div class="proc-d" id="txt-p1d">Escuchamos tus necesidades y objetivos para diseñar la solución perfecta.</div></div>
+    <div class="proc-card"><div class="proc-n">02</div><div class="proc-t" id="txt-p2t">Propuesta</div><div class="proc-d" id="txt-p2d">Presupuesto detallado en menos de 24 horas. Sin compromiso.</div></div>
+    <div class="proc-card"><div class="proc-n">03</div><div class="proc-t" id="txt-p3t">Desarrollo</div><div class="proc-d" id="txt-p3d">Diseñamos con actualizaciones periódicas y tu aprobación en cada etapa.</div></div>
+    <div class="proc-card"><div class="proc-n">04</div><div class="proc-t" id="txt-p4t">Entrega</div><div class="proc-d" id="txt-p4d">Lanzamos y acompañamos 15 días con ajustes sin coste adicional.</div></div>
+  </div>
+</div>
+
+<!-- PRECIOS -->
+<div class="precios stack-section" id="precios">
+  <div class="sec-row">
+    <div>
+      <div class="sec-num">04 —</div>
+      <div class="sec-h" id="txt-sh4">Planes <em>transparentes</em></div>
+    </div>
+  </div>
+  <div class="precios-grid">
+    <div class="plan-card">
+      <div class="plan-tag" id="txt-pp1">Plan</div>
+      <div class="plan-name" id="txt-pn1">Básico</div>
+      <div class="plan-desc" id="txt-pd1">Ideal para negocios que necesitan presencia online rápida y efectiva.</div>
+      <div class="plan-price"><div class="plan-price-n">200€</div><div class="plan-price-s" id="txt-ps1">pago único</div></div>
+      <div class="plan-delivery" id="txt-pde1">Entrega · 5–7 días</div>
+      <div class="plan-features">
+        <div class="pf"><span class="pf-dot"></span><span id="txt-pf11">Landing page una sola página</span></div>
+        <div class="pf"><span class="pf-dot"></span><span id="txt-pf12">Diseño 100% personalizado</span></div>
+        <div class="pf"><span class="pf-dot"></span><span id="txt-pf13">Adaptada a móvil y tablet</span></div>
+        <div class="pf"><span class="pf-dot"></span><span id="txt-pf14">Formulario de contacto</span></div>
+        <div class="pf"><span class="pf-dot"></span><span id="txt-pf15">Bilingüe ES + EN</span></div>
+      </div>
+      <button class="plan-btn" onclick="openModal('basic')" id="txt-pb1">Solicitar</button>
+    </div>
+    <div class="plan-card featured">
+      <div class="plan-tag" id="txt-pp2">Plan más popular</div>
+      <div class="plan-name" id="txt-pn2">Profesional</div>
+      <div class="plan-desc" id="txt-pd2">Para empresas que quieren una presencia digital completa y memorable.</div>
+      <div class="plan-price"><div class="plan-price-n">400€</div><div class="plan-price-s" id="txt-ps2">pago único</div></div>
+      <div class="plan-delivery" id="txt-pde2">Entrega · 10–14 días</div>
+      <div class="plan-features">
+        <div class="pf"><span class="pf-dot"></span><span id="txt-pf21">Varias secciones y páginas</span></div>
+        <div class="pf"><span class="pf-dot"></span><span id="txt-pf22">Diseño premium personalizado</span></div>
+        <div class="pf"><span class="pf-dot"></span><span id="txt-pf23">Optimización SEO básica</span></div>
+        <div class="pf"><span class="pf-dot"></span><span id="txt-pf24">Galería de proyectos/fotos</span></div>
+        <div class="pf"><span class="pf-dot"></span><span id="txt-pf25">Integración redes sociales</span></div>
+        <div class="pf"><span class="pf-dot"></span><span id="txt-pf26">Bilingüe ES + EN</span></div>
+      </div>
+      <button class="plan-btn" onclick="openModal('pro')" id="txt-pb2">Solicitar</button>
+    </div>
+    <div class="plan-card">
+      <div class="plan-tag" id="txt-pp3">Plan</div>
+      <div class="plan-name" id="txt-pn3">Tienda Online</div>
+      <div class="plan-desc" id="txt-pd3">E-commerce completo para vender en internet desde el primer día.</div>
+      <div class="plan-price"><div class="plan-price-n">800€</div><div class="plan-price-s" id="txt-ps3">pago único</div></div>
+      <div class="plan-delivery" id="txt-pde3">Entrega · 14–21 días</div>
+      <div class="plan-features">
+        <div class="pf"><span class="pf-dot"></span><span id="txt-pf31">Tienda completa con carrito</span></div>
+        <div class="pf"><span class="pf-dot"></span><span id="txt-pf32">Pasarela de pago Stripe/PayPal</span></div>
+        <div class="pf"><span class="pf-dot"></span><span id="txt-pf33">Gestión de productos y stock</span></div>
+        <div class="pf"><span class="pf-dot"></span><span id="txt-pf34">Diseño profesional a medida</span></div>
+        <div class="pf"><span class="pf-dot"></span><span id="txt-pf35">Bilingüe ES + EN</span></div>
+      </div>
+      <button class="plan-btn" onclick="openModal('shop')" id="txt-pb3">Solicitar</button>
+    </div>
+  </div>
+</div>
+
+<!-- PORTFOLIO -->
+<div class="portfolio stack-section" id="portfolio">
+  <div class="sec-row">
+    <div>
+      <div class="sec-num">05 —</div>
+      <div class="sec-h" id="txt-sh5">Nuestro <em>trabajo</em></div>
+    </div>
+  </div>
+  <div class="port-grid">
+    <div class="port-card">
+      <div class="port-card-top">
+        <div class="port-cat" id="txt-pt1g">Diseño Web</div>
+        <div class="port-live"><span class="port-live-dot"></span><span id="txt-pt1lv">En línea</span></div>
+      </div>
+      <div class="port-visual"><div class="port-visual-text">G</div></div>
+      <div class="port-name" id="txt-pt1n">Gazly Agency</div>
+      <div class="port-desc" id="txt-pt1d">Web corporativa bilingüe con diseño editorial, formulario de contacto integrado, sección de precios y portfolio.</div>
+    </div>
+    <div class="port-card clickable" onclick="window.open('https://vaultshop-csih.onrender.com','_blank')" style="cursor:none">
+      <div class="port-card-top">
+        <div class="port-cat" id="txt-pt2g">E-commerce</div>
+        <div class="port-live"><span class="port-live-dot"></span><span id="txt-pt2lv">En línea</span></div>
+      </div>
+      <div class="port-visual"><div class="port-visual-text">V</div></div>
+      <div class="port-name" id="txt-pt2n">Vault — Accesos Premium</div>
+      <div class="port-desc" id="txt-pt2d">Tienda de accesos digitales con panel admin, modo oscuro/claro y soporte bilingüe ES/EN.</div>
+    </div>
+    <div class="port-card port-soon">
+      <div class="port-card-top">
+        <div class="port-cat" id="txt-ptct">Próximamente</div>
+      </div>
+      <div class="port-visual"><div class="port-visual-text">?</div></div>
+      <div class="port-soon-t" id="txt-ptcst">Tu proyecto aquí</div>
+      <div class="port-soon-s" id="txt-ptcss">Los proyectos de nuestros clientes aparecerán aquí. ¿Quieres ser el primero?</div>
+    </div>
+    <div class="port-card port-soon">
+      <div class="port-card-top">
+        <div class="port-cat" id="txt-ptct2">Próximamente</div>
+      </div>
+      <div class="port-visual"><div class="port-visual-text">?</div></div>
+      <div class="port-soon-t" id="txt-ptcst2">Tu proyecto aquí</div>
+      <div class="port-soon-s" id="txt-ptcss2">¿Tienes un negocio que merece una web de alto impacto? Hablemos.</div>
+    </div>
+  </div>
+</div>
+
+<!-- CONTACTO -->
+<div class="contacto stack-section" id="contacto">
+  <div class="contacto-inner">
+    <h2 class="con-h" id="txt-conh">¿Listo para empezar<br>tu <em>proyecto?</em></h2>
+    <p class="con-sub" id="txt-cons">Cuéntanos tu idea y te enviamos un presupuesto personalizado en menos de 24 horas. Sin compromiso, sin coste.</p>
+    <div class="con-grid">
+      <div class="con-info">
+        <div class="con-item">
+          <div class="con-ico"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--acid)" stroke-width="1.5" stroke-linecap="round"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg></div>
+          <div><div class="con-label" id="txt-ci1l">Ubicación</div><div class="con-value">Sitges, Barcelona · España</div></div>
+        </div>
+        <div class="con-item">
+          <div class="con-ico"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--acid)" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+          <div><div class="con-label" id="txt-ci2l">Respuesta</div><div class="con-value" id="txt-ci2v">Menos de 24 horas</div></div>
+        </div>
+        <div class="con-item">
+          <div class="con-ico"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--acid)" stroke-width="1.5" stroke-linecap="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+          <div><div class="con-label">Email</div><div class="con-value">gazlyagency@gmail.com</div></div>
+        </div>
+        <div class="con-item">
+          <div class="con-ico"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--acid)" stroke-width="1.5" stroke-linecap="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="var(--acid)" stroke="none"/></svg></div>
+          <div><div class="con-label">Instagram</div><div class="con-value">@gazlyagency</div></div>
+        </div>
+      </div>
+      <div class="con-form">
+        <input class="con-input" type="text" placeholder="Nombre completo" id="f-name"/>
+        <input class="con-input" type="email" placeholder="Email" id="f-email"/>
+        <select class="con-select" id="f-srv">
+          <option value="" disabled selected id="txt-fls">Selecciona un servicio</option>
+          <option id="txt-fw2">Página web</option>
+          <option id="txt-fshop">Tienda online</option>
+          <option id="txt-fauto">Automatización</option>
+          <option id="txt-fother">Otro / Consulta</option>
+        </select>
+        <textarea class="con-input con-textarea" placeholder="Cuéntanos tu proyecto..." id="f-msg"></textarea>
+        <button class="con-submit" onclick="submitForm()" id="txt-fsb">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          <span id="txt-fsblab">Enviar mensaje</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div><!-- /stack-wrap -->
+
+<footer>
+  <div class="footer-logo">Gazly<span class="logo-dot"></span></div>
+  <div class="footer-mid" id="txt-fc">© 2026 Gazly Digital Agency · Alvaro Ferreira</div>
+  <div class="footer-by">Sitges, Barcelona · España</div>
+</footer>
+
+<script>
+// CURSOR — funciona en cualquier fondo
+const cd=document.getElementById('cd'),cr=document.getElementById('cr');
+let mx=0,my=0;
+document.addEventListener('mousemove',e=>{
+  mx=e.clientX;my=e.clientY;
+  cd.style.left=mx+'px';cd.style.top=my+'px';
+  cr.style.left=mx+'px';cr.style.top=my+'px';
+});
+document.querySelectorAll('a,button,.srv-row,.port-card,.proc-card,.plan-card,.nos-val,.nos-stat').forEach(el=>{
+  el.addEventListener('mouseenter',()=>cr.classList.add('hovered'));
+  el.addEventListener('mouseleave',()=>cr.classList.remove('hovered'));
+});
+
+function goTo(id){const el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'smooth'});}
+
+function submitForm(){
+  const n=document.getElementById('f-name').value.trim();
+  const e=document.getElementById('f-email').value.trim();
+  if(!n||!e){
+    if(!n)document.getElementById('f-name').style.borderColor='rgba(200,241,53,.6)';
+    if(!e)document.getElementById('f-email').style.borderColor='rgba(200,241,53,.6)';
+    return;
+  }
+  const btn=document.getElementById('txt-fsb');
+  btn.innerHTML='<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg> ¡Mensaje enviado!';
+  btn.style.background='#3a9e3a';btn.style.color='#fff';
+}
+
+// LANG
+const T={
+  es:{navcta:'Hablemos',nl_srv:'Servicios',nl_nos:'Nosotros',nl_pre:'Precios',nl_por:'Portfolio',nl_con:'Contacto',tag:'Agencia Digital · Sitges, Barcelona',h1:'Transformamos<br><span class="line2">ideas en</span><br><span class="accent">realidades</span>',cta1:'Iniciar proyecto',cta2:'Ver servicios',hbl1:'Fundada en',hbl2:'Especialidades',hbv2:'Webs · Tiendas · Automatizaciones',hbl3:'Sobre nosotros',hbp:'Diseñamos y desarrollamos presencias digitales de alto impacto para empresas que exigen excelencia.',sh1:'Lo que <em>hacemos</em>',s1:'Páginas Web',s1d:'Diseñamos páginas atractivas, rápidas y profesionales que representan tu negocio y convierten visitas en clientes.',s1p:'desde 200€',s1t:'5–7 días',s2:'Tiendas Online',s2d:'Lanza tu tienda con pasarela de pago integrada y diseño que inspira confianza.',s2p:'desde 400€',s2t:'10–14 días',s3:'Automatizaciones',s3d:'Eliminamos tareas repetitivas con scripts y flujos automatizados.',s3p:'desde 100€',s3t:'Según proyecto',sh2:'Sobre <em>Gazly</em>',np1:'En Gazly combinamos diseño de alto nivel con tecnología moderna para crear experiencias digitales que no solo impresionan, sino que convierten visitantes en clientes.',np2:'Con base en Sitges, Barcelona, operamos con clientes locales e internacionales. Cada proyecto recibe la misma atención al detalle.',v1t:'Excelencia',v1d:'Cada píxel, cada línea de código, pensada para impactar.',v2t:'Claridad',v2d:'Comunicación directa, presupuestos transparentes, sin sorpresas.',v3t:'Velocidad',v3d:'Entregas rápidas sin sacrificar calidad.',v4t:'Compromiso',v4d:'Tu éxito es nuestro éxito. Somos tu partner digital.',st1:'Proyectos completados\nen 2025–2026',st2:'Tiempo máximo\nde respuesta',st3:'Satisfacción\ngarantizada',st4:'Bilingüe nativo\nEspañol & English',sh3:'Cómo <em>trabajamos</em>',p1t:'Briefing',p1d:'Escuchamos tus necesidades para diseñar la solución perfecta.',p2t:'Propuesta',p2d:'Presupuesto detallado en menos de 24 horas.',p3t:'Desarrollo',p3d:'Diseñamos con actualizaciones periódicas y tu aprobación.',p4t:'Entrega',p4d:'Lanzamos y acompañamos 15 días con ajustes sin coste.',sh4:'Planes <em>transparentes</em>',pp1:'Plan',pn1:'Básico',pd1:'Ideal para negocios que necesitan presencia online rápida.',ps1:'pago único',pde1:'Entrega · 5–7 días',pf11:'Landing page una sola página',pf12:'Diseño 100% personalizado',pf13:'Adaptada a móvil y tablet',pf14:'Formulario de contacto',pf15:'Bilingüe ES + EN',pb1:'Solicitar',pp2:'Plan más popular',pn2:'Profesional',pd2:'Para empresas que quieren una presencia digital completa.',ps2:'pago único',pde2:'Entrega · 10–14 días',pf21:'Varias secciones y páginas',pf22:'Diseño premium personalizado',pf23:'Optimización SEO básica',pf24:'Galería de proyectos/fotos',pf25:'Integración redes sociales',pf26:'Bilingüe ES + EN',pb2:'Solicitar',pp3:'Plan',pn3:'Tienda Online',pd3:'E-commerce completo para vender desde el primer día.',ps3:'pago único',pde3:'Entrega · 14–21 días',pf31:'Tienda completa con carrito',pf32:'Pasarela de pago Stripe/PayPal',pf33:'Gestión de productos y stock',pf34:'Diseño profesional a medida',pf35:'Bilingüe ES + EN',pb3:'Solicitar',sh5:'Nuestro <em>trabajo</em>',pt1g:'Diseño Web',pt1lv:'En línea',pt1n:'Gazly Agency',pt1d:'Web corporativa bilingüe con diseño editorial, formulario, precios y portfolio.',pt2g:'E-commerce',pt2lv:'En línea',pt2n:'Vault — Accesos Premium',pt2d:'Tienda de accesos digitales con panel admin, modo oscuro/claro y soporte bilingüe.',ptct:'Próximamente',ptcst:'Tu proyecto aquí',ptcss:'¿Quieres ser el primero?',ptct2:'Próximamente',ptcst2:'Tu proyecto aquí',ptcss2:'¿Tienes un negocio que merece una web de alto impacto?',conh:'¿Listo para empezar<br>tu <em>proyecto?</em>',cons:'Cuéntanos tu idea y te enviamos un presupuesto personalizado en menos de 24 horas.',ci1l:'Ubicación',ci2l:'Respuesta',ci2v:'Menos de 24 horas',fls:'Selecciona un servicio',fw2:'Página web',fshop:'Tienda online',fauto:'Automatización',fother:'Otro / Consulta',fsblab:'Enviar mensaje',fc:'© 2026 Gazly Digital Agency · Alvaro Ferreira'},
+  en:{navcta:"Let's talk",nl_srv:'Services',nl_nos:'About',nl_pre:'Pricing',nl_por:'Portfolio',nl_con:'Contact',tag:'Digital Agency · Sitges, Barcelona',h1:'We transform<br><span class="line2">ideas into</span><br><span class="accent">realities</span>',cta1:'Start project',cta2:'See services',hbl1:'Founded in',hbl2:'Services',hbv2:'Websites · Stores · Automations',hbl3:'About us',hbp:'We design and develop high-impact digital presences for companies that demand excellence.',sh1:'What we <em>do</em>',s1:'Websites',s1d:'We design attractive, fast and professional pages that convert visits into customers.',s1p:'from 200€',s1t:'5–7 days',s2:'Online Stores',s2d:'Launch your store with integrated payment gateway and design that inspires trust.',s2p:'from 400€',s2t:'10–14 days',s3:'Automations',s3d:'We eliminate repetitive tasks with scripts and automated workflows.',s3p:'from 100€',s3t:'By project',sh2:'About <em>Gazly</em>',np1:'At Gazly we combine high-level design with modern technology to create digital experiences that not only impress, but convert visitors into customers.',np2:'Based in Sitges, Barcelona, we operate with local and international clients.',v1t:'Excellence',v1d:'Every pixel, every line of code, designed to impact.',v2t:'Clarity',v2d:'Direct communication, transparent budgets, no surprises.',v3t:'Speed',v3d:'Fast deliveries without sacrificing quality.',v4t:'Commitment',v4d:'Your success is our success. We are your long-term digital partner.',st1:'Projects completed\nin 2025–2026',st2:'Maximum response\ntime',st3:'Satisfaction\nguaranteed',st4:'Native bilingual\nSpanish & English',sh3:'How we <em>work</em>',p1t:'Briefing',p1d:'We listen to your needs to design the perfect solution.',p2t:'Proposal',p2d:'Detailed budget in less than 24 hours.',p3t:'Development',p3d:'We design with periodic updates and your approval.',p4t:'Delivery',p4d:'We launch and support 15 days with free adjustments.',sh4:'<em>Transparent</em> plans',pp1:'Plan',pn1:'Basic',pd1:'Ideal for businesses needing a quick online presence.',ps1:'one-time',pde1:'Delivery · 5–7 days',pf11:'Single-page landing page',pf12:'100% custom design',pf13:'Mobile & tablet responsive',pf14:'Contact form',pf15:'Bilingual ES + EN',pb1:'Request',pp2:'Most popular',pn2:'Professional',pd2:'For companies wanting a complete digital presence.',ps2:'one-time',pde2:'Delivery · 10–14 days',pf21:'Multiple sections & pages',pf22:'Premium custom design',pf23:'Basic SEO optimization',pf24:'Project/photo gallery',pf25:'Social media integration',pf26:'Bilingual ES + EN',pb2:'Request',pp3:'Plan',pn3:'Online Store',pd3:'Complete e-commerce to sell online from day one.',ps3:'one-time',pde3:'Delivery · 14–21 days',pf31:'Full store with cart',pf32:'Payment gateway Stripe/PayPal',pf33:'Product & stock management',pf34:'Professional custom design',pf35:'Bilingual ES + EN',pb3:'Request',sh5:'Our <em>work</em>',pt1g:'Web Design',pt1lv:'Live',pt1n:'Gazly Agency',pt1d:'Bilingual corporate website with editorial design, contact form, pricing and portfolio.',pt2g:'E-commerce',pt2lv:'Live',pt2n:'Vault — Premium Access',pt2d:'Digital access store with admin panel, dark/light mode and bilingual ES/EN support.',ptct:'Coming soon',ptcst:'Your project here',ptcss:'Want to be the first?',ptct2:'Coming soon',ptcst2:'Your project here',ptcss2:'Do you have a business that deserves a high-impact website?',conh:'Ready to start<br>your <em>project?</em>',cons:'Tell us your idea and we will send you a personalised quote in less than 24 hours.',ci1l:'Location',ci2l:'Response',ci2v:'Less than 24 hours',fls:'Select a service',fw2:'Website',fshop:'Online store',fauto:'Automation',fother:'Other / Inquiry',fsblab:'Send message',fc:'© 2026 Gazly Digital Agency · Alvaro Ferreira'},
+  fr:{navcta:'Parlons',nl_srv:'Services',nl_nos:'À propos',nl_pre:'Tarifs',nl_por:'Portfolio',nl_con:'Contact',tag:'Agence Digitale · Sitges, Barcelone',h1:'Nous transformons<br><span class="line2">les idées en</span><br><span class="accent">réalités</span>',cta1:'Démarrer un projet',cta2:'Voir les services',hbl1:'Fondée en',hbl2:'Services',hbv2:'Sites web · Boutiques · Automatisations',hbl3:'À propos',hbp:'Nous concevons des présences digitales à fort impact pour des entreprises exigeantes.',sh1:'Ce que nous <em>faisons</em>',s1:'Sites Web',s1d:'Nous concevons des pages attractives et professionnelles qui convertissent les visites en clients.',s1p:'à partir de 200€',s1t:'5–7 jours',s2:'Boutiques en ligne',s2d:'Lancez votre boutique avec passerelle de paiement et un design qui inspire confiance.',s2p:'à partir de 400€',s2t:'10–14 jours',s3:'Automatisations',s3d:'Nous éliminons les tâches répétitives avec des scripts et flux automatisés.',s3p:'à partir de 100€',s3t:'Selon projet',sh2:'À propos de <em>Gazly</em>',np1:'Chez Gazly nous combinons design de haut niveau et technologie moderne pour créer des expériences digitales qui impressionnent et convertissent.',np2:'Basés à Sitges, Barcelone, nous travaillons avec des clients locaux et internationaux.',v1t:'Excellence',v1d:'Chaque pixel, chaque ligne de code, pensée pour impacter.',v2t:'Clarté',v2d:'Communication directe, budgets transparents, sans surprises.',v3t:'Rapidité',v3d:'Livraisons rapides sans sacrifier la qualité.',v4t:'Engagement',v4d:'Votre succès est notre succès. Votre partenaire digital.',st1:'Projets complétés\nen 2025–2026',st2:'Délai maximum\nde réponse',st3:'Satisfaction\ngarantie',st4:'Bilingue natif\nEspagnol & Anglais',sh3:'Comment nous <em>travaillons</em>',p1t:'Briefing',p1d:'Nous écoutons vos besoins pour concevoir la solution parfaite.',p2t:'Proposition',p2d:'Devis détaillé en moins de 24 heures.',p3t:'Développement',p3d:'Nous concevons avec mises à jour et votre approbation.',p4t:'Livraison',p4d:'Nous lançons et accompagnons 15 jours avec ajustements offerts.',sh4:'Plans <em>transparents</em>',pp1:'Plan',pn1:'Basique',pd1:'Idéal pour les entreprises qui ont besoin d\'une présence en ligne rapide.',ps1:'paiement unique',pde1:'Livraison · 5–7 jours',pf11:'Landing page une page',pf12:'Design 100% personnalisé',pf13:'Adapté mobile et tablette',pf14:'Formulaire de contact',pf15:'Bilingue ES + EN',pb1:'Demander',pp2:'Le plus populaire',pn2:'Professionnel',pd2:'Pour les entreprises souhaitant une présence digitale complète.',ps2:'paiement unique',pde2:'Livraison · 10–14 jours',pf21:'Plusieurs sections et pages',pf22:'Design premium personnalisé',pf23:'Optimisation SEO de base',pf24:'Galerie projets/photos',pf25:'Intégration réseaux sociaux',pf26:'Bilingue ES + EN',pb2:'Demander',pp3:'Plan',pn3:'Boutique en ligne',pd3:'E-commerce complet pour vendre dès le premier jour.',ps3:'paiement unique',pde3:'Livraison · 14–21 jours',pf31:'Boutique complète avec panier',pf32:'Passerelle Stripe/PayPal',pf33:'Gestion produits et stocks',pf34:'Design professionnel sur mesure',pf35:'Bilingue ES + EN',pb3:'Demander',sh5:'Notre <em>travail</em>',pt1g:'Design Web',pt1lv:'En ligne',pt1n:'Gazly Agency',pt1d:'Site corporate bilingue avec design éditorial, formulaire, tarifs et portfolio.',pt2g:'E-commerce',pt2lv:'En ligne',pt2n:'Vault — Accès Premium',pt2d:'Boutique d\'accès digitaux avec panel admin, mode sombre/clair et support bilingue.',ptct:'Bientôt',ptcst:'Votre projet ici',ptcss:'Vous voulez être le premier?',ptct2:'Bientôt',ptcst2:'Votre projet ici',ptcss2:'Vous avez un business qui mérite un site à fort impact?',conh:'Prêt à démarrer<br>votre <em>projet?</em>',cons:'Partagez-nous votre idée et nous vous envoyons un devis personnalisé en moins de 24 heures.',ci1l:'Localisation',ci2l:'Réponse',ci2v:'Moins de 24 heures',fls:'Sélectionnez un service',fw2:'Site web',fshop:'Boutique en ligne',fauto:'Automatisation',fother:'Autre / Consultation',fsblab:'Envoyer le message',fc:'© 2026 Gazly Digital Agency · Alvaro Ferreira'},
+  de:{navcta:'Reden wir',nl_srv:'Leistungen',nl_nos:'Über uns',nl_pre:'Preise',nl_por:'Portfolio',nl_con:'Kontakt',tag:'Digitalagentur · Sitges, Barcelona',h1:'Wir verwandeln<br><span class="line2">Ideen in</span><br><span class="accent">Realitäten</span>',cta1:'Projekt starten',cta2:'Leistungen ansehen',hbl1:'Gegründet',hbl2:'Leistungen',hbv2:'Websites · Shops · Automatisierungen',hbl3:'Über uns',hbp:'Wir entwickeln digitale Präsenzen mit hoher Wirkung für Unternehmen, die Exzellenz fordern.',sh1:'Was wir <em>tun</em>',s1:'Websites',s1d:'Wir gestalten attraktive, schnelle und professionelle Seiten, die Besucher in Kunden verwandeln.',s1p:'ab 200€',s1t:'5–7 Tage',s2:'Online-Shops',s2d:'Starten Sie Ihren Shop mit integriertem Zahlungsportal und vertrauenserweckendem Design.',s2p:'ab 400€',s2t:'10–14 Tage',s3:'Automatisierungen',s3d:'Wir eliminieren repetitive Aufgaben mit Skripten und automatisierten Workflows.',s3p:'ab 100€',s3t:'Je nach Projekt',sh2:'Über <em>Gazly</em>',np1:'Bei Gazly kombinieren wir hochwertiges Design mit moderner Technologie, um digitale Erlebnisse zu schaffen, die beeindrucken und konvertieren.',np2:'Mit Sitz in Sitges, Barcelona, arbeiten wir mit lokalen und internationalen Kunden.',v1t:'Exzellenz',v1d:'Jedes Pixel, jede Codezeile, um Wirkung zu erzielen.',v2t:'Klarheit',v2d:'Direkte Kommunikation, transparente Budgets, keine Überraschungen.',v3t:'Schnelligkeit',v3d:'Schnelle Lieferungen ohne Qualitätsverlust.',v4t:'Engagement',v4d:'Ihr Erfolg ist unser Erfolg. Ihr digitaler Partner.',st1:'Abgeschlossene Projekte\n2025–2026',st2:'Maximale\nAntwortzeit',st3:'Zufriedenheit\ngarantiert',st4:'Nativ zweisprachig\nSpanisch & Englisch',sh3:'Wie wir <em>arbeiten</em>',p1t:'Briefing',p1d:'Wir hören Ihren Bedürfnissen zu, um die perfekte Lösung zu entwickeln.',p2t:'Angebot',p2d:'Detailliertes Budget in weniger als 24 Stunden.',p3t:'Entwicklung',p3d:'Wir entwickeln mit regelmäßigen Updates und Ihrer Genehmigung.',p4t:'Lieferung',p4d:'Wir starten und begleiten 15 Tage mit kostenlosen Anpassungen.',sh4:'<em>Transparente</em> Pläne',pp1:'Plan',pn1:'Basic',pd1:'Ideal für Unternehmen, die eine schnelle Online-Präsenz benötigen.',ps1:'Einmalzahlung',pde1:'Lieferung · 5–7 Tage',pf11:'Einseitige Landing Page',pf12:'100% individuelles Design',pf13:'Mobil & Tablet optimiert',pf14:'Kontaktformular',pf15:'Zweisprachig ES + EN',pb1:'Anfragen',pp2:'Beliebtester',pn2:'Professionell',pd2:'Für Unternehmen, die eine vollständige digitale Präsenz wünschen.',ps2:'Einmalzahlung',pde2:'Lieferung · 10–14 Tage',pf21:'Mehrere Abschnitte & Seiten',pf22:'Premium-Design',pf23:'Basis-SEO-Optimierung',pf24:'Projekt-/Fotogalerie',pf25:'Social-Media-Integration',pf26:'Zweisprachig ES + EN',pb2:'Anfragen',pp3:'Plan',pn3:'Online-Shop',pd3:'Vollständiger E-Commerce zum Verkaufen ab Tag eins.',ps3:'Einmalzahlung',pde3:'Lieferung · 14–21 Tage',pf31:'Vollständiger Shop mit Warenkorb',pf32:'Zahlungsportal Stripe/PayPal',pf33:'Produkt- und Lagerverwaltung',pf34:'Professionelles Design',pf35:'Zweisprachig ES + EN',pb3:'Anfragen',sh5:'Unsere <em>Arbeit</em>',pt1g:'Web Design',pt1lv:'Online',pt1n:'Gazly Agency',pt1d:'Zweisprachige Corporate-Website mit redaktionellem Design, Kontaktformular, Preisen und Portfolio.',pt2g:'E-Commerce',pt2lv:'Online',pt2n:'Vault — Premium-Zugang',pt2d:'Digitaler Zugangshop mit Admin-Panel, Hell-/Dunkel-Modus und zweisprachigem Support.',ptct:'Demnächst',ptcst:'Ihr Projekt hier',ptcss:'Wollen Sie der Erste sein?',ptct2:'Demnächst',ptcst2:'Ihr Projekt hier',ptcss2:'Haben Sie ein Unternehmen, das eine hochwertige Website verdient?',conh:'Bereit, Ihr<br><em>Projekt zu starten?</em>',cons:'Erzählen Sie uns Ihre Idee und wir senden Ihnen in weniger als 24 Stunden ein Angebot.',ci1l:'Standort',ci2l:'Antwort',ci2v:'Weniger als 24 Stunden',fls:'Leistung auswählen',fw2:'Website',fshop:'Online-Shop',fauto:'Automatisierung',fother:'Anderes / Anfrage',fsblab:'Nachricht senden',fc:'© 2026 Gazly Digital Agency · Alvaro Ferreira'},
+  ca:{navcta:'Parlem',nl_srv:'Serveis',nl_nos:'Nosaltres',nl_pre:'Preus',nl_por:'Portfolio',nl_con:'Contacte',tag:'Agència Digital · Sitges, Barcelona',h1:'Transformem<br><span class="line2">idees en</span><br><span class="accent">realitats</span>',cta1:'Iniciar projecte',cta2:'Veure serveis',hbl1:'Fundada el',hbl2:'Especialitats',hbv2:'Webs · Botigues · Automatitzacions',hbl3:'Sobre nosaltres',hbp:'Dissenyem i desenvolupem presències digitals d\'alt impacte per a empreses que exigeixen excel·lència.',sh1:'El que <em>fem</em>',s1:'Pàgines Web',s1d:'Dissenyem pàgines atractives, ràpides i professionals que converteixen visites en clients.',s1p:'des de 200€',s1t:'5–7 dies',s2:'Botigues Online',s2d:'Llança la teva botiga amb passarel·la de pagament integrada i disseny que inspira confiança.',s2p:'des de 400€',s2t:'10–14 dies',s3:'Automatitzacions',s3d:'Eliminem tasques repetitives amb scripts i fluxos automatitzats.',s3p:'des de 100€',s3t:'Segons projecte',sh2:'Sobre <em>Gazly</em>',np1:'A Gazly combinem disseny d\'alt nivell amb tecnologia moderna per crear experiències digitals que no només impressionen, sinó que converteixen visitants en clients.',np2:'Amb seu a Sitges, Barcelona, treballem amb clients locals i internacionals.',v1t:'Excel·lència',v1d:'Cada píxel, cada línia de codi, pensada per impactar.',v2t:'Claredat',v2d:'Comunicació directa, pressupostos transparents, sense sorpreses.',v3t:'Velocitat',v3d:'Lliuraments ràpids sense sacrificar qualitat.',v4t:'Compromís',v4d:'El teu èxit és el nostre èxit. Som el teu partner digital.',st1:'Projectes completats\nel 2025–2026',st2:'Temps màxim\nde resposta',st3:'Satisfacció\ngarantida',st4:'Bilingüe natiu\nEspanyol & Anglès',sh3:'Com <em>treballem</em>',p1t:'Briefing',p1d:'Escoltem les teves necessitats per dissenyar la solució perfecta.',p2t:'Proposta',p2d:'Pressupost detallat en menys de 24 hores.',p3t:'Desenvolupament',p3d:'Dissenyem amb actualitzacions periòdiques i la teva aprovació.',p4t:'Lliurament',p4d:'Llancem i acompanyem 15 dies amb ajustos sense cost.',sh4:'Plans <em>transparents</em>',pp1:'Pla',pn1:'Bàsic',pd1:'Ideal per a negocis que necessiten presència online ràpida.',ps1:'pagament únic',pde1:'Lliurament · 5–7 dies',pf11:'Landing page d\'una sola pàgina',pf12:'Disseny 100% personalitzat',pf13:'Adaptada a mòbil i tauleta',pf14:'Formulari de contacte',pf15:'Bilingüe ES + EN',pb1:'Sol·licitar',pp2:'Pla més popular',pn2:'Professional',pd2:'Per a empreses que volen una presència digital completa.',ps2:'pagament únic',pde2:'Lliurament · 10–14 dies',pf21:'Diverses seccions i pàgines',pf22:'Disseny premium personalitzat',pf23:'Optimització SEO bàsica',pf24:'Galeria de projectes/fotos',pf25:'Integració xarxes socials',pf26:'Bilingüe ES + EN',pb2:'Sol·licitar',pp3:'Pla',pn3:'Botiga Online',pd3:'E-commerce complet per vendre des del primer dia.',ps3:'pagament únic',pde3:'Lliurament · 14–21 dies',pf31:'Botiga completa amb cistell',pf32:'Passarel·la de pagament Stripe/PayPal',pf33:'Gestió de productes i estoc',pf34:'Disseny professional a mida',pf35:'Bilingüe ES + EN',pb3:'Sol·licitar',sh5:'El nostre <em>treball</em>',pt1g:'Disseny Web',pt1lv:'En línia',pt1n:'Gazly Agency',pt1d:'Web corporativa bilingüe amb disseny editorial, formulari, preus i portfolio.',pt2g:'E-commerce',pt2lv:'En línia',pt2n:'Vault — Accessos Premium',pt2d:'Botiga d\'accessos digitals amb panel admin, mode fosc/clar i suport bilingüe ES/EN.',ptct:'Pròximament',ptcst:'El teu projecte aquí',ptcss:'Vols ser el primer?',ptct2:'Pròximament',ptcst2:'El teu projecte aquí',ptcss2:'Tens un negoci que mereix una web d\'alt impacte?',conh:'Llest per començar<br>el teu <em>projecte?</em>',cons:'Explica\'ns la teva idea i t\'enviem un pressupost personalitzat en menys de 24 hores.',ci1l:'Ubicació',ci2l:'Resposta',ci2v:'Menys de 24 hores',fls:'Selecciona un servei',fw2:'Pàgina web',fshop:'Botiga online',fauto:'Automatització',fother:'Altre / Consulta',fsblab:'Enviar missatge',fc:'© 2026 Gazly Digital Agency · Alvaro Ferreira'}
+};
+
+let curLang='es';
+function toggleLangMenu(){document.getElementById('lang-sel-wrap').classList.toggle('open');}
+document.addEventListener('click',function(e){const s=document.getElementById('lang-sel-wrap');if(s&&!s.contains(e.target))s.classList.remove('open');});
+
+function setLang(l,flag,code){
+  curLang=l;
+  document.getElementById('cur-flag-g').textContent=flag;
+  document.getElementById('cur-code-g').textContent=code;
+  document.querySelectorAll('.lang-drop-opt').forEach(o=>o.classList.remove('active'));
+  event.currentTarget.classList.add('active');
+  document.getElementById('lang-sel-wrap').classList.remove('open');
+  const d=T[l];
+  const s=(id,v,html=false)=>{const el=document.getElementById(id);if(el)html?el.innerHTML=v:el.textContent=v};
+  s('txt-navcta',d.navcta);s('nl-srv',d.nl_srv);s('nl-nos',d.nl_nos);s('nl-pre',d.nl_pre);s('nl-por',d.nl_por);s('nl-con',d.nl_con);
+  s('txt-tag',d.tag);s('txt-h1',d.h1,true);s('txt-cta1',d.cta1);s('txt-cta2',d.cta2);
+  s('txt-hbl1',d.hbl1);s('txt-hbl2',d.hbl2);s('txt-hbv2',d.hbv2);s('txt-hbl3',d.hbl3);s('txt-hbp',d.hbp);
+  s('txt-sh1',d.sh1,true);
+  s('txt-s1',d.s1);s('txt-s1d',d.s1d);s('txt-s1p',d.s1p);s('txt-s1t',d.s1t);
+  s('txt-s2',d.s2);s('txt-s2d',d.s2d);s('txt-s2p',d.s2p);s('txt-s2t',d.s2t);
+  s('txt-s3',d.s3);s('txt-s3d',d.s3d);s('txt-s3p',d.s3p);s('txt-s3t',d.s3t);
+  s('txt-sh2',d.sh2,true);s('txt-np1',d.np1);s('txt-np2',d.np2);
+  s('txt-v1t',d.v1t);s('txt-v1d',d.v1d);s('txt-v2t',d.v2t);s('txt-v2d',d.v2d);s('txt-v3t',d.v3t);s('txt-v3d',d.v3d);s('txt-v4t',d.v4t);s('txt-v4d',d.v4d);
+  s('txt-st1',d.st1);s('txt-st2',d.st2);s('txt-st3',d.st3);s('txt-st4',d.st4);
+  s('txt-sh3',d.sh3,true);
+  s('txt-p1t',d.p1t);s('txt-p1d',d.p1d);s('txt-p2t',d.p2t);s('txt-p2d',d.p2d);s('txt-p3t',d.p3t);s('txt-p3d',d.p3d);s('txt-p4t',d.p4t);s('txt-p4d',d.p4d);
+  s('txt-sh4',d.sh4,true);
+  s('txt-pp1',d.pp1);s('txt-pn1',d.pn1);s('txt-pd1',d.pd1);s('txt-ps1',d.ps1);s('txt-pde1',d.pde1);
+  s('txt-pf11',d.pf11);s('txt-pf12',d.pf12);s('txt-pf13',d.pf13);s('txt-pf14',d.pf14);s('txt-pf15',d.pf15);s('txt-pb1',d.pb1);
+  s('txt-pp2',d.pp2);s('txt-pn2',d.pn2);s('txt-pd2',d.pd2);s('txt-ps2',d.ps2);s('txt-pde2',d.pde2);
+  s('txt-pf21',d.pf21);s('txt-pf22',d.pf22);s('txt-pf23',d.pf23);s('txt-pf24',d.pf24);s('txt-pf25',d.pf25);s('txt-pf26',d.pf26);s('txt-pb2',d.pb2);
+  s('txt-pp3',d.pp3);s('txt-pn3',d.pn3);s('txt-pd3',d.pd3);s('txt-ps3',d.ps3);s('txt-pde3',d.pde3);
+  s('txt-pf31',d.pf31);s('txt-pf32',d.pf32);s('txt-pf33',d.pf33);s('txt-pf34',d.pf34);s('txt-pf35',d.pf35);s('txt-pb3',d.pb3);
+  s('txt-sh5',d.sh5,true);
+  s('txt-pt1g',d.pt1g);s('txt-pt1lv',d.pt1lv);s('txt-pt1n',d.pt1n);s('txt-pt1d',d.pt1d);
+  s('txt-pt2g',d.pt2g);s('txt-pt2lv',d.pt2lv);s('txt-pt2n',d.pt2n);s('txt-pt2d',d.pt2d);
+  s('txt-ptct',d.ptct);s('txt-ptcst',d.ptcst);s('txt-ptcss',d.ptcss);
+  s('txt-ptct2',d.ptct2);s('txt-ptcst2',d.ptcst2);s('txt-ptcss2',d.ptcss2);
+  s('txt-conh',d.conh,true);s('txt-cons',d.cons);
+  s('txt-ci1l',d.ci1l);s('txt-ci2l',d.ci2l);s('txt-ci2v',d.ci2v);
+  s('txt-fls',d.fls);s('txt-fw2',d.fw2);s('txt-fshop',d.fshop);s('txt-fauto',d.fauto);s('txt-fother',d.fother);
+  s('txt-fsblab',d.fsblab);s('txt-fc',d.fc);
+}
+// SCROLL STACK — z-index incremental
+(function(){
+  document.querySelectorAll('.stack-section').forEach((sec,i)=>sec.style.zIndex=10+i);
+})();
+function toggleTheme(){
+  const isDark=document.documentElement.getAttribute('data-theme')==='dark';
+  document.documentElement.setAttribute('data-theme',isDark?'light':'dark');
+  document.getElementById('theme-icon').textContent=isDark?'☀️':'🌙';
+  localStorage.setItem('gazly-theme',isDark?'light':'dark');
+}
+// Aplicar tema guardado
+(function(){
+  const saved=localStorage.getItem('gazly-theme');
+  if(saved==='dark'){
+    document.documentElement.setAttribute('data-theme','dark');
+    document.addEventListener('DOMContentLoaded',()=>{
+      const ic=document.getElementById('theme-icon');
+      if(ic)ic.textContent='🌙';
+    });
+  }
+})();
+const PLANS={
+  basic:{tag:'Plan Básico',name:'Básico',price:'200€',desc:'Ideal para negocios que necesitan una presencia online rápida y efectiva. Diseño personalizado entregado en 5–7 días hábiles. Perfecto para emprendedores, negocios locales y profesionales independientes.',features:['Landing page de una sola página','Diseño 100% personalizado','Adaptada a móvil y tablet','Formulario de contacto','Bilingüe ES + EN','15 días de soporte incluido']},
+  pro:{tag:'Plan más popular',name:'Profesional',price:'400€',desc:'Para empresas que quieren una presencia digital completa y memorable. Varias páginas y secciones, optimización SEO y conexión con redes sociales. Entrega en 10–14 días.',features:['Varias secciones y páginas','Diseño premium personalizado','Optimización SEO básica','Galería de proyectos/fotos','Integración redes sociales','Bilingüe ES + EN','15 días de soporte incluido']},
+  shop:{tag:'Plan E-commerce',name:'Tienda Online',price:'800€',desc:'E-commerce completo con todo lo necesario para vender en internet desde el primer día. Gestión de productos, pasarela de pago y diseño que inspira confianza. Entrega en 14–21 días.',features:['Tienda completa con carrito de compra','Pasarela de pago Stripe/PayPal','Gestión de productos y stock','Diseño profesional a medida','Panel de administración','Bilingüe ES + EN','15 días de soporte incluido']}
+};
+function openModal(plan){
+  const p=PLANS[plan];
+  document.getElementById('modal-tag').textContent=p.tag;
+  document.getElementById('modal-name').textContent=p.name;
+  document.getElementById('modal-price').textContent=p.price+' · pago único';
+  document.getElementById('modal-desc').textContent=p.desc;
+  const fl=document.getElementById('modal-features');
+  fl.innerHTML=p.features.map(f=>`<div class="modal-pf"><span class="modal-pf-dot"></span><span>${f}</span></div>`).join('');
+  document.getElementById('plan-modal').classList.add('open');
+}
+function closeModal(e){if(e.target===document.getElementById('plan-modal'))document.getElementById('plan-modal').classList.remove('open');}
+</script>
+
+<!-- MODAL PLANES -->
+<div class="modal-overlay" id="plan-modal" onclick="closeModal(event)">
+  <div class="modal-box">
+    <button class="modal-close" onclick="document.getElementById('plan-modal').classList.remove('open')">✕</button>
+    <div class="modal-plan-tag" id="modal-tag"></div>
+    <div class="modal-plan-name" id="modal-name"></div>
+    <div class="modal-plan-price" id="modal-price"></div>
+    <div class="modal-plan-desc" id="modal-desc"></div>
+    <div class="modal-features" id="modal-features"></div>
+    <button class="modal-cta" onclick="goTo('contacto');document.getElementById('plan-modal').classList.remove('open')">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      <span id="modal-cta-txt">Solicitar este plan</span>
+    </button>
+  </div>
+</div>
+
+<!-- LANG SELECTOR -->
+<div style="position:fixed;bottom:1.8rem;right:1.8rem;z-index:400">
+  <div class="lang-sel-wrap" id="lang-sel-wrap">
+    <button class="lang-cur-btn" onclick="toggleLangMenu()">
+      <span id="cur-flag-g">🇪🇸</span>
+      <span id="cur-code-g">ES</span>
+      <span class="arr">▾</span>
+    </button>
+    <div class="lang-drop-menu">
+      <div class="lang-drop-opt active" onclick="setLang('es','🇪🇸','ES')">🇪🇸 Español</div>
+      <div class="lang-drop-opt" onclick="setLang('en','🇬🇧','EN')">🇬🇧 English</div>
+      <div class="lang-drop-opt" onclick="setLang('fr','🇫🇷','FR')">🇫🇷 Français</div>
+      <div class="lang-drop-opt" onclick="setLang('de','🇩🇪','DE')">🇩🇪 Deutsch</div>
+      <div class="lang-drop-opt" onclick="setLang('ca','🏴󠁥󠁳󠁣󠁴󠁿','CA')">🏴󠁥󠁳󠁣󠁴󠁿 Català</div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
